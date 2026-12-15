@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adu Aksi Kata: Kaidah Kebahasaan Cerpen</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#0a0628;overflow:hidden}
+body{display:flex;align-items:center;justify-content:center;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+#st{position:relative;background:#1b1647;color:#fff;font-family:"Trebuchet MS","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.3;display:grid;grid-template-rows:6em 1fr 5.2em;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:.3em solid #ffd23f;outline-offset:.1em}
+#hd{display:flex;align-items:center;gap:1.2em;padding:0 1.5em;background:#120d38;border-bottom:.2em solid #ffd23f}
+#hd h1{font-size:1.7em;margin:0;color:#ffd23f;white-space:nowrap}
+#chips{display:flex;gap:.6em;flex:1;justify-content:center}
+.cp{font-size:1.15em;font-weight:700;padding:.45em .9em;border-radius:2em;border:.14em solid #6f66c4;color:#cfcaff;white-space:nowrap}
+.cp.dn{background:#19d3c5;border-color:#19d3c5;color:#062a27}
+.cp.cu{background:#ffd23f;border-color:#ffd23f;color:#2a1f00}
+#sc{font-size:1.6em;font-weight:800;color:#19d3c5;white-space:nowrap}
+#mu{font-size:1.5em;background:#2b2470;border:.1em solid #6f66c4;border-radius:.5em;width:2.2em;height:2.2em}
+#mn{min-height:0;display:flex;flex-direction:column}
+#ft{display:flex;align-items:center;padding:0 1.8em;font-size:1.45em;font-weight:700}
+#ft.i{background:#2b2470}#ft.ok{background:#0f6b3a}#ft.bad{background:#a31212}
+.ctr{margin:auto;text-align:center;max-width:78em;padding:1em}
+.big{font-size:5.6em;font-weight:900;color:#ffd23f;line-height:1;margin:.1em 0}
+.sub{font-size:2em;margin:.3em 0 .8em}
+.fl{font-size:5em;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-.15em)}}
+.bt{font-size:1.9em;font-weight:800;padding:.6em 1.6em;border:0;border-radius:.7em;background:#ffd23f;color:#2a1f00;box-shadow:0 .25em 0 #b8921a;margin:.4em}
+.bt.sc{background:#19d3c5;box-shadow:0 .25em 0 #0c8f86;color:#062a27}
+.bt:active{transform:translateY(.15em);box-shadow:0 .1em 0 #b8921a}
+.ins{display:grid;gap:.9em;text-align:left;font-size:1.5em;margin:.6em 0 1em}
+.ins div{background:#2b2470;border-radius:.8em;padding:.7em 1em;border-left:.4em solid #ffd23f}
+.ins b{color:#ffd23f}
+#ar{flex:1;display:grid;grid-template-columns:13em 1fr 13em;gap:1.2em;padding:1em 1.5em;min-height:0}
+.chr{background:#2b2470;border-radius:1em;text-align:center;padding:.8em .5em;align-self:start}
+.chr .em{font-size:6em;line-height:1.1}
+.chr b{display:block;font-size:1.3em}
+.hp{font-size:1.5em;margin:.3em 0}
+.hb{height:1.2em;background:#0f0b33;border-radius:1em;overflow:hidden;margin:.5em .5em .3em}
+.hb i{display:block;height:100%;background:#ff4d8d;transition:width .4s}
+.chr small{font-size:1.1em;color:#ffd23f}
+.hurt{animation:sh .4s;background:#8a1a3a}
+.hitx{animation:sh .4s;background:#7a5d00}
+@keyframes sh{0%,100%{transform:translateX(0)}25%{transform:translateX(-.8em)}75%{transform:translateX(.8em)}}
+#cp{background:#fffdf5;color:#1b1647;border-radius:1em;padding:1em 1.4em;overflow:auto;min-height:0}
+#cp h2{margin:0 0 .2em;font-size:1.9em;color:#1b1647}
+#cp .hn{font-size:1.2em;color:#4a3f9a;margin:0 0 .6em;font-weight:600}
+.wd{font:inherit;font-size:1.65em;padding:.1em .3em;margin:.12em .08em;border:.1em solid #c9c4e6;border-radius:.4em;background:#f1eeff;color:#1b1647}
+.wd.ok{background:#b7f3c9;border-color:#15803d;font-weight:800}
+.wd.no{background:#ffd0d0;border-color:#b91c1c;text-decoration:line-through}
+.sn{display:block;margin-bottom:.5em;line-height:1.9}
+.mg{display:grid;grid-template-columns:1fr 1fr;gap:.7em 1.2em}
+.mc{text-align:left;font-size:1.35em;padding:.55em .8em;min-height:3.6em;border:.15em solid #c9c4e6;border-radius:.7em;background:#f1eeff;font-weight:600;color:#1b1647}
+.mc small{display:block;font-weight:400;font-size:.75em;color:#3b3380}
+.mc.se{border-color:#ff4d8d;background:#ffe0ec}
+.mc.dn{background:#b7f3c9;border-color:#15803d;opacity:.85}
+.qs{font-size:2.1em;line-height:1.5;margin:.3em 0 .6em;font-family:Georgia,serif}
+.qs u{text-decoration-thickness:.12em;text-decoration-color:#ff4d8d;font-weight:800;background:#fff0a8}
+.og{display:grid;grid-template-columns:1fr 1fr;gap:.7em}
+.ob{font-size:1.5em;font-weight:700;padding:.8em .5em;border:.15em solid #c9c4e6;border-radius:.7em;background:#f1eeff;color:#1b1647}
+.ob.no{background:#ffd0d0;border-color:#b91c1c;text-decoration:line-through}
+#ov{position:absolute;inset:0;background:rgba(10,6,40,.88);display:flex;align-items:center;justify-content:center;z-index:5}
+#ov .bx{background:#fffdf5;color:#1b1647;border-radius:1.2em;padding:1.6em 3em;text-align:center;max-width:62em;border:.3em solid #ffd23f}
+#ov h2{font-size:3.4em;margin:0}
+#ov p{font-size:1.6em;margin:.4em 0}
+.stars{font-size:4em;color:#e6a800}
+.tb{width:100%;border-collapse:collapse;font-size:1.5em;margin:.6em 0}
+.tb td,.tb th{padding:.4em .6em;border-bottom:.08em solid #4a3f9a;text-align:left}
+.rc{text-align:left;font-size:1.3em;display:grid;gap:.4em;margin:.5em 0}
+.rc div{background:#2b2470;border-radius:.6em;padding:.45em .9em}
+.rc b{color:#ffd23f}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="st"></div>
+<script>
+const $=s=>document.querySelector(s),st=$('#st');
+const KD={T:['Konjungsi temporal','Penghubung urutan waktu: kemudian, lalu, ketika, akhirnya.'],A:['Verba aksi','Kata kerja tindakan fisik: menebas, melompat, berlari.'],D:['Kalimat langsung','Ucapan tokoh yang ditulis dalam tanda petik.'],S:['Kata sifat dan citraan','Kata yang melukiskan suasana: gelap, dingin, redup.'],M:['Majas','Bahasa kiasan: perumpamaan, metafora, personifikasi.']};
+function parse(s){const r=/\{([TASDM]):([^}]+)\}|[^\s{]+/g;let m,o=[];while(m=r.exec(s))o.push(m[1]?{g:m[1],w:m[2]}:{g:null,w:m[0]});return o}
+const R1=[
+{g:'T',q:'Tebas semua konjungsi temporal!',s:[
+'{T:Mula-mula}, Bayu {A:menghunus} pedang kayunya di tengah lapangan.',
+'{T:Kemudian} ia {A:melompat} dan {A:menebas} bayangan lawannya.',
+'Napasnya memburu {T:ketika} bunyi lonceng {A:menggema}.',
+'{T:Akhirnya}, ia {A:berdiri} dengan lutut yang {S:gemetar}.']},
+{g:'D',q:'Tangkap semua kalimat langsung!',s:[
+'Sang guru {A:berseru}, {D:“Jaga kudamu, Bayu!”}',
+'Bayu {A:menjawab} lantang, {D:“Saya siap, Guru.”}',
+'{T:Lalu} angin {A:menerbangkan} debu {S:tebal} ke udara.',
+'{D:“Mulai!”} teriak wasit.']}];
+R1.forEach(r=>{r.p=r.s.map(parse);r.n=r.p.flat().filter(t=>t.g==r.g).length});
+const MT=[
+{g:'T',e:'Sesudah bel berbunyi, para pendekar bergegas masuk arena.'},
+{g:'A',e:'Rina melompat, memutar badan, dan menendang papan kayu itu.'},
+{g:'D',e:'“Awas di belakangmu!” teriak Dani.'},
+{g:'S',e:'Arena itu gelap, sunyi, dan berbau besi tua.'},
+{g:'M',e:'Amarahnya meledak seperti gunung berapi.'}];
+const QZ=[
+{s:'Naga itu mengaum, <u>lalu</u> menyemburkan api.',g:'T'},
+{s:'Pedang itu <u>menebas</u> udara dengan cepat.',g:'A'},
+{s:'<u>“Menyerahlah, Kesatria!”</u> raung sang naga.',g:'D'},
+{s:'Langit sore berwarna <u>jingga kelam</u>, dan udara terasa panas menyesakkan.',g:'S'},
+{s:'<u>Jantungnya berdebar bagaikan genderang perang.</u>',g:'M'}];
+const MS=[{n:'Tebas Kata',e:'👻',en:'Bayangan Typo'},{n:'Jodohkan Jurus',e:'👹',en:'Raksasa Salah Kaprah'},{n:'Duel Naga',e:'🐲',en:'Naga Salah Ketik'}];
+const sh=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+let S,ms,FB=['i','Siap bertarung? Tekan Mulai Petualangan!'],mute=false,AC;
+const reset=()=>{S={scr:'open',m:0,score:0,res:[],h:3,combo:0,base:0,ov:null,an:null}};reset();
+function snd(ok){try{if(mute)return;AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.resume)AC.resume();const t=AC.currentTime;(ok?[660,880]:[220,150]).forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=ok?'sine':'sawtooth';o.frequency.value=f;g.gain.setValueAtTime(.15,t+i*.12);g.gain.exponentialRampToValueAtTime(.001,t+i*.12+.2);o.connect(g);g.connect(AC.destination);o.start(t+i*.12);o.stop(t+i*.12+.22)})}catch(e){}}
+function fit(){const w=Math.min(innerWidth,innerHeight*16/9);st.style.width=w+'px';st.style.height=w*9/16+'px';st.style.fontSize=w/100+'px'}
+addEventListener('resize',fit);
+const fb=(t,m)=>{FB=[t,m]};
+function startM(i){S.m=i;S.h=3;S.combo=0;S.base=S.score;S.ov=null;S.scr='m';
+if(i==0)ms={r:0,f:{},b:{},tot:7,done:0};
+if(i==1)ms={sel:null,d:{},ro:sh([0,1,2,3,4]),tot:5,done:0};
+if(i==2)ms={q:0,x:{},lock:0,tot:5,done:0,O:QZ.map(q=>sh([q.g,...sh(Object.keys(KD).filter(k=>k!=q.g)).slice(0,3)]))};
+fb('i',['Ketuk kata yang cocok dengan perintah. Salah ketuk berarti kehilangan nyawa!','Ketuk satu kaidah, lalu ketuk contoh kalimat yang cocok.','Pilih kaidah kebahasaan bagian bergaris bawah untuk melukai naga!'][i]);render()}
+function res(ok,txt){
+if(ok){S.combo++;const b=5*Math.min(S.combo-1,4);S.score+=10+b;ms.done++;fb('ok','✔ '+txt+' +'+(10+b)+(b?' (kombo x'+S.combo+')':''));S.an='en'}
+else{S.combo=0;S.h--;fb('bad','✖ '+txt);S.an='hr'}
+snd(ok);render();
+if(S.h<=0)setTimeout(lose,700);else if(ms.done>=ms.tot)setTimeout(win,700)}
+function win(){const b=20*S.h;S.score+=b;S.res[S.m]={sc:S.score-S.base,h:S.h};
+S.ov=`<h2>Misi ${S.m+1} berhasil!</h2><p>${MS[S.m].en} kalah.</p><p>Sisa nyawa ${'❤️'.repeat(S.h)} memberi bonus <b>+${b}</b></p><button class="bt" data-a="next">${S.m<2?'Lanjut ke Misi '+(S.m+2):'Lihat hasil akhir'}</button>`;render()}
+function lose(){S.ov=`<h2>Kamu kalah!</h2><p>Nyawa habis. Baca lagi kaidahnya, lalu coba lagi. Skor misi ini dikembalikan.</p><button class="bt" data-a="retry">Coba lagi</button><button class="bt sc" data-a="menu">Menu awal</button>`;render()}
+function bar(){return`<div id="hd"><h1>Adu Aksi Kata</h1><div id="chips">${MS.map((m,i)=>`<span class="cp ${S.res[i]?'dn':S.scr=='m'&&S.m==i?'cu':''}">${i+1} ${m.n}</span>`).join('')}</div><div id="sc">Skor ${S.score}</div><button id="mu" data-a="mute" aria-label="Suara">${mute?'🔇':'🔊'}</button></div>`}
+function vOpen(){return`<div class="ctr"><div class="fl">🦸⚔️👹</div><div class="big">Adu Aksi Kata</div><p class="sub">Misi kaidah kebahasaan cerita pendek untuk kelas XI</p><button class="bt" data-a="info">Mulai Petualangan</button></div>`}
+function vInfo(){return`<div class="ctr"><h2 style="font-size:3em;margin:.1em;color:#ffd23f">Cara bermain</h2><div class="ins"><div><b>Misi 1, Tebas Kata:</b> ketuk kata yang cocok dengan perintah.</div><div><b>Misi 2, Jodohkan Jurus:</b> ketuk kaidah, lalu ketuk contoh kalimatnya.</div><div><b>Misi 3, Duel Naga:</b> pilih kaidah bagian bergaris bawah.</div><div><b>Aturan:</b> jawaban benar melukai musuh (+10, kombo menambah bonus). Jawaban salah mengurangi 1 dari 3 nyawa. Sisa nyawa jadi bonus 20 poin.</div></div><button class="bt" data-a="go">Mulai Misi 1</button></div>`}
+function arena(p){const e=MS[S.m];return`<div id="ar"><div class="chr ${S.an=='hr'?'hurt':''}"><div class="em">🦸</div><b>Pendekar Kata</b><div class="hp">${'❤️'.repeat(S.h)}${'🖤'.repeat(3-S.h)}</div><small>Kombo ${S.combo}</small></div><div id="cp">${p}</div><div class="chr ${S.an=='en'?'hitx':''}"><div class="em">${e.e}</div><b>${e.en}</b><div class="hb"><i style="width:${100-ms.done/ms.tot*100}%"></i></div><small>Tenaga musuh</small></div></div>`}
+function vM1(){const r=R1[ms.r],f=Object.keys(ms.f).filter(k=>k[0]==ms.r).length;
+return arena(`<h2>${r.q}</h2><p class="hn">${KD[r.g][0]}: ${KD[r.g][1]} Ronde ${ms.r+1}/2, ditemukan ${f}/${r.n}</p>`+r.p.map((s,i)=>`<span class="sn">`+s.map((t,j)=>{const id=ms.r+'-'+i+'-'+j;return`<button class="wd ${ms.f[id]?'ok':ms.b[id]?'no':''}" data-a="w" data-i="${i}" data-j="${j}">${t.w}</button>`}).join(' ')+'</span>').join(''))}
+function vM2(){return arena(`<h2>Jodohkan jurus dengan contohnya!</h2><p class="hn">Ketuk satu kartu di kiri dan satu di kanan.</p><div class="mg"><div>${MT.map((m,i)=>`<button class="mc ${ms.d[i]?'dn':ms.sel&&ms.sel.s=='L'&&ms.sel.i==i?'se':''}" style="width:100%;margin-bottom:.6em" data-a="L" data-i="${i}">${KD[m.g][0]}<small>${KD[m.g][1]}</small></button>`).join('')}</div><div>${ms.ro.map((k,i)=>`<button class="mc ${ms.d[k]?'dn':ms.sel&&ms.sel.s=='R'&&ms.sel.i==i?'se':''}" style="width:100%;margin-bottom:.6em" data-a="R" data-i="${i}">${MT[k].e}</button>`).join('')}</div></div>`)}
+function vM3(){const q=QZ[Math.min(ms.q,4)],o=ms.O[Math.min(ms.q,4)];
+return arena(`<h2>Serangan ${Math.min(ms.q+1,5)}/5: kaidah apa yang tampak?</h2><div class="qs">${q.s}</div><div class="og">${o.map(k=>`<button class="ob ${ms.x[ms.q+k]?'no':''}" data-a="o" data-k="${k}">${KD[k][0]}</button>`).join('')}</div>`)}
+const hearts=()=>S.res.reduce((a,r)=>a+r.h,0),stars=()=>hearts()>=8?3:hearts()>=5?2:1;
+function vHasil(){const s=stars();return`<div class="ctr"><div class="stars">${'★'.repeat(s)}${'☆'.repeat(3-s)}</div><div class="big" style="font-size:3.6em">${['','Pendekar Kata Pemula','Pendekar Kata Andal','Pendekar Kata Sejati'][s]}</div><p style="font-size:1.5em;margin:.2em">Kamu menaklukkan tiga musuh. Ingat lima kaidah kebahasaan cerpen:</p><div class="rc">${Object.keys(KD).map(k=>`<div><b>${KD[k][0]}:</b> ${KD[k][1]}</div>`).join('')}</div><button class="bt" data-a="skor">Lihat skor akhir</button></div>`}
+function vSkor(){return`<div class="ctr"><h2 style="font-size:3em;margin:.1em;color:#ffd23f">Skor akhir</h2><table class="tb"><tr><th>Misi</th><th>Skor</th><th>Sisa nyawa</th></tr>${MS.map((m,i)=>`<tr><td>${i+1}. ${m.n}</td><td>${S.res[i]?S.res[i].sc:0}</td><td>${'❤️'.repeat(S.res[i]?S.res[i].h:0)}</td></tr>`).join('')}<tr style="font-weight:900;color:#19d3c5"><td>Total</td><td colspan="2">${S.score} poin, ${'★'.repeat(stars())}</td></tr></table><button class="bt" data-a="menu">Main lagi</button></div>`}
+function render(){let m='';
+if(S.scr=='open')m=vOpen();else if(S.scr=='info')m=vInfo();else if(S.scr=='hasil')m=vHasil();else if(S.scr=='skor')m=vSkor();else m=[vM1,vM2,vM3][S.m]();
+st.innerHTML=bar()+`<div id="mn">${m}</div><div id="ft" class="${FB[0]}">${FB[1]}</div>`+(S.ov?`<div id="ov"><div class="bx">${S.ov}</div></div>`:'');S.an=null}
+const cl=w=>w.replace(/[.,;!?”“]+/g,'');
+st.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.a,d=b.dataset;
+if(a=='mute'){mute=!mute;render();return}
+if(a=='info'){S.scr='info';fb('i','Baca aturannya dulu, lalu mulai misi.');render()}
+else if(a=='go'||a=='retry'){if(a=='retry')S.score=S.base;startM(a=='go'?0:S.m)}
+else if(a=='menu'){reset();fb('i','Siap bertarung? Tekan Mulai Petualangan!');render()}
+else if(a=='next'){if(S.m<2)startM(S.m+1);else{S.ov=null;S.scr='hasil';fb('ok','Semua misi selesai. Kamu hebat!');render()}}
+else if(a=='skor'){S.scr='skor';fb('i','Ini rekap skormu.');render()}
+else if(a=='w'){const r=R1[ms.r],t=r.p[d.i][d.j],id=ms.r+'-'+d.i+'-'+d.j;if(ms.f[id]||ms.b[id]||S.ov)return;
+if(t.g==r.g){ms.f[id]=1;res(true,`“${cl(t.w)}” termasuk ${KD[r.g][0]}.`);const f=Object.keys(ms.f).filter(k=>k[0]==ms.r).length;if(f==r.n&&ms.r<1&&S.h>0)setTimeout(()=>{if(!S.ov){ms.r++;fb('i','Ronde 2! Perhatikan perintah baru.');render()}},1100)}
+else{ms.b[id]=1;res(false,t.g?`“${cl(t.w)}” adalah ${KD[t.g][0]}, bukan ${KD[r.g][0]}.`:`“${cl(t.w)}” bukan ${KD[r.g][0]}.`)}}
+else if(a=='L'||a=='R'){if(S.ov)return;const i=+d.i,s=a;const k=s=='R'?ms.ro[i]:i;if(ms.d[k])return;
+if(ms.sel&&ms.sel.s!=s){const k2=ms.sel.s=='R'?ms.ro[ms.sel.i]:ms.sel.i;ms.sel=null;
+if(k2==k){ms.d[k]=1;res(true,`Tepat! Kalimat itu menunjukkan ${KD[MT[k].g][0]}.`)}else res(false,'Belum cocok. Baca lagi definisi kaidahnya.')}
+else{ms.sel={s,i};fb('i','Sekarang ketuk pasangannya di sisi lain.');render()}}
+else if(a=='o'){if(ms.lock||S.ov)return;const q=QZ[ms.q],k=d.k;
+if(k==q.g){ms.lock=1;res(true,`${KD[k][0]} itu benar: ${KD[k][1]}`);if(ms.q<4)setTimeout(()=>{ms.q++;ms.lock=0;render()},1200)}
+else{ms.x[ms.q+k]=1;res(false,`Bukan ${KD[k][0]}. Coba pilihan lain.`)}}});
+fit();render();
+</script>
+</body>
+</html>
